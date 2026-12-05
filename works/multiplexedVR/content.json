@@ -1,0 +1,172 @@
+{
+    "jp": {
+        "title": "VR環境の多重化による\n\n協働とコミュニケーションの支援",
+        "top": "header.jpg",
+        "about": [
+            {
+                "type": "text",
+                "content": [
+                    "同じ場にいる複数のユーザそれぞれに個別化されたVR環境を多重的に提示し，必要に応じて相手の文脈へ切り替え・共有できる「Multiplexed VR」の研究です．物理空間の共有と個人最適な環境の両立という，照明環境多重化（Light'em）から続く「環境の多重化」というコンセプトをVR空間へ展開したものです．"
+                ]
+            },
+            {
+                "type": "image",
+                "content": "concept_jp.jpg"
+            },
+            {
+                "type": "text",
+                "content": [
+                    "VR会議を想定した3人1組のブレインストーミング実験では，環境を多重化することで仮想空間の切り替え回数が大きく増え，生成されるアイデアの質が向上しました．行き詰まったときにヒントを求めて短時間に次々と空間を切り替える「ザッピング」も見られるようになり，周囲に気兼ねなく環境を変えられることが自由な発想を後押ししたと考えられます．一方で，同じ場にいる感覚であるコプレゼンス（共在感）は低下することも分かりました．"
+                ]
+            },
+            {
+                "type": "image",
+                "content": "result1_jp.jpg"
+            },
+            {
+                "type": "text",
+                "content": [
+                    "多重化された環境では，相手がいま何を見ているのかが分かりにくくなります．そこで，互いが見ている仮想空間をアイコンとして相手の頭上に表示し，文脈を共有できるようにする手法を提案しました．2人1組の実験の結果，すでに親しい間柄のペアでは，アイコンによってコミュニケーションへの満足度が向上しました．一方でザッピングの回数は減少しており，互いの様子が見えることによるコミュニケーションの促進と，空間を自由に切り替えられることとの間にトレードオフがあることが示唆されています．"
+                ]
+            },
+            {
+                "type": "image",
+                "content": "icon_jp.jpg"
+            },
+            {
+                "type": "image",
+                "content": "result2_jp.jpg"
+            }
+        ],
+        "publication": [
+            {
+                "title": "Evaluation of the Impact of Visualizing Mutual Contexts in Multiplexed Virtual Environments on Creativity in Discussions",
+                "publish": "Augmented Humans 2025",
+                "vol": "pp.216-228",
+                "when": 2025,
+                "where": "",
+                "doi": "https://doi.org/10.1145/3745900.3746094",
+                "award": "",
+                "authors": [
+                    "Masahiro Kamihira",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Multiplexed VR: Individualized Multiplexing Virtual Environment to Facilitate Switches for Group Ideation Creativity",
+                "publish": "Augmented Humans 2024",
+                "vol": "pp.168-180",
+                "when": 2024,
+                "where": "",
+                "doi": "https://doi.org/10.1145/3652920.3652935",
+                "award": "",
+                "authors": [
+                    "Masahiro Kamihira",
+                    "Juro Hosoi",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            }
+        ],
+        "media": [],
+        "exhibition": [],
+        "contributor": [
+            {
+                "name": "上平 将裕"
+            },
+            {
+                "name": "細井 十楽"
+            },
+            {
+                "name": "伴 祐樹"
+            },
+            {
+                "name": "割澤 伸一"
+            }
+        ]
+    },
+    "en": {
+        "title": "Multiplexed VR:\n\nIndividualized Virtual Environments for Collaboration",
+        "top": "header.jpg",
+        "about": [
+            {
+                "type": "text",
+                "content": [
+                    "Multiplexed VR presents individually optimized virtual environments to multiple co-located users, allowing them to switch into and share each other's context when needed. It extends our concept of 'environment multiplexing' — which began with the multiplexed lighting system Light'em — into virtual reality, reconciling a shared physical space with individually optimal environments."
+                ]
+            },
+            {
+                "type": "image",
+                "content": "concept_en.jpg"
+            },
+            {
+                "type": "text",
+                "content": [
+                    "In a brainstorming experiment with groups of three simulating a VR meeting, multiplexing the environment greatly increased the number of virtual-environment switches and improved the quality of the generated ideas. Multiplexing also gave rise to 'zapping' — rapidly flipping through environments in search of inspiration when stuck — suggesting that being able to change one's surroundings without disturbing others encourages freer thinking. On the other hand, co-presence, the sense of being together, decreased."
+                ]
+            },
+            {
+                "type": "image",
+                "content": "result1_en.jpg"
+            },
+            {
+                "type": "text",
+                "content": [
+                    "In a multiplexed environment, it becomes harder to tell what the other person is seeing. We therefore proposed displaying an icon above each user's avatar that shows the virtual environment they are currently in, so that contexts can be shared. In an experiment with pairs, the icon improved satisfaction with communication among pairs who already knew each other well. At the same time, zapping decreased, suggesting a trade-off between facilitating communication by making each other's state visible and the freedom to switch environments at will."
+                ]
+            },
+            {
+                "type": "image",
+                "content": "icon_en.jpg"
+            }
+        ],
+        "publication": [
+            {
+                "title": "Evaluation of the Impact of Visualizing Mutual Contexts in Multiplexed Virtual Environments on Creativity in Discussions",
+                "publish": "Augmented Humans 2025",
+                "vol": "pp.216-228",
+                "when": 2025,
+                "where": "",
+                "doi": "https://doi.org/10.1145/3745900.3746094",
+                "award": "",
+                "authors": [
+                    "Masahiro Kamihira",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Multiplexed VR: Individualized Multiplexing Virtual Environment to Facilitate Switches for Group Ideation Creativity",
+                "publish": "Augmented Humans 2024",
+                "vol": "pp.168-180",
+                "when": 2024,
+                "where": "",
+                "doi": "https://doi.org/10.1145/3652920.3652935",
+                "award": "",
+                "authors": [
+                    "Masahiro Kamihira",
+                    "Juro Hosoi",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            }
+        ],
+        "media": [],
+        "exhibition": [],
+        "contributor": [
+            {
+                "name": "Masahiro Kamihira"
+            },
+            {
+                "name": "Juro Hosoi"
+            },
+            {
+                "name": "Yuki Ban"
+            },
+            {
+                "name": "Shin'ichi Warisawa"
+            }
+        ]
+    }
+}

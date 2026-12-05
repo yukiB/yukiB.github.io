@@ -1,7 +1,7 @@
 {
     "jp": {
         "title": "生体情報計測HMD",
-        "top": "cover.jpg",
+        "top": "header.jpg",
         "about": [
             {
                 "type": "text",
@@ -71,7 +71,7 @@
     },
     "en": {
         "title": "Biological Infomation Sensing HMD",
-        "top": "cover.jpg",
+        "top": "header.jpg",
         "about": [
             {
                 "type": "text",

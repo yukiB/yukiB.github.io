@@ -1,0 +1,122 @@
+{
+    "jp": {
+        "title": "振動触覚フィードバックを用いた\n\n手持ち型呼吸誘導デバイス",
+        "top": "top.jpg",
+        "about": [
+            {
+                "type": "text",
+                "content": [
+                    "手のひらに収まる柔らかなデバイスを通じて，呼吸をゆるやかに誘導する研究です．呼吸音に同期した振動触覚フィードバックと，自分の呼吸に少し遅延させた拡縮運動を組み合わせることで，装着の負担なく自然に呼吸ペースへ介入する手持ち型の呼吸誘導手法を提案しています．",
+                    "関連して，呼吸周期に同期した触覚キューが遠隔協調学習における主観的ワークロードを低減しエンゲージメントを高めることも，大阪大学との共同研究で確認しています．"
+                ]
+            }
+        ],
+        "publication": [
+            {
+                "title": "A Preliminary Study of Handheld Haptic Breathing Guidance Using Vibrotactile Feedback Synchronized with Breathing Sounds and Delayed Expansion and Contraction Motion",
+                "publish": "SAP '26: ACM Symposium on Applied Perception 2026 (Poster)",
+                "vol": "",
+                "when": 2026,
+                "where": "",
+                "doi": "",
+                "award": "",
+                "authors": [
+                    "Taro Kurashima",
+                    "Shin'ichi Warisawa",
+                    "Yuki Ban"
+                ]
+            },
+            {
+                "title": "Breathing-Cycle Haptic Cues Reduce Perceived Mental Workload and Enhance Engagement in Remote Collaborative Learning",
+                "publish": "IEEE Access",
+                "vol": "vol. 14, pp. 128160-128170",
+                "when": 2026,
+                "where": "",
+                "doi": "https://doi.org/10.1109/ACCESS.2026.3724855",
+                "award": "",
+                "authors": [
+                    "Gayeon Lee",
+                    "Shizuka Shirai",
+                    "Yuki Ban",
+                    "Takuto Nakamura",
+                    "Naoya Chiba",
+                    "Yuki Uranishi"
+                ]
+            }
+        ],
+        "media": [],
+        "exhibition": [],
+        "contributor": [
+            {
+                "name": "倉嶋 太郎"
+            },
+            {
+                "name": "割澤 伸一"
+            },
+            {
+                "name": "伴 祐樹"
+            }
+        ],
+        "posY": "25%"
+    },
+    "en": {
+        "title": "Handheld Breathing Guidance\n\nusing Vibrotactile Feedback",
+        "top": "top.jpg",
+        "about": [
+            {
+                "type": "text",
+                "content": [
+                    "This research gently guides breathing through a soft handheld device. By combining vibrotactile feedback synchronized with breathing sounds and expansion-contraction motion slightly delayed from the user's own respiration, we propose a handheld breathing-guidance method that intervenes in breathing pace naturally, without wearables.",
+                    "Relatedly, our joint research with Osaka University showed that breathing-cycle haptic cues reduce perceived mental workload and enhance engagement in remote collaborative learning."
+                ]
+            }
+        ],
+        "publication": [
+            {
+                "title": "A Preliminary Study of Handheld Haptic Breathing Guidance Using Vibrotactile Feedback Synchronized with Breathing Sounds and Delayed Expansion and Contraction Motion",
+                "publish": "SAP '26: ACM Symposium on Applied Perception 2026 (Poster)",
+                "vol": "",
+                "when": 2026,
+                "where": "",
+                "doi": "",
+                "award": "",
+                "authors": [
+                    "Taro Kurashima",
+                    "Shin'ichi Warisawa",
+                    "Yuki Ban"
+                ]
+            },
+            {
+                "title": "Breathing-Cycle Haptic Cues Reduce Perceived Mental Workload and Enhance Engagement in Remote Collaborative Learning",
+                "publish": "IEEE Access",
+                "vol": "vol. 14, pp. 128160-128170",
+                "when": 2026,
+                "where": "",
+                "doi": "https://doi.org/10.1109/ACCESS.2026.3724855",
+                "award": "",
+                "authors": [
+                    "Gayeon Lee",
+                    "Shizuka Shirai",
+                    "Yuki Ban",
+                    "Takuto Nakamura",
+                    "Naoya Chiba",
+                    "Yuki Uranishi"
+                ]
+            }
+        ],
+        "media": [],
+        "exhibition": [],
+        "contributor": [
+            {
+                "name": "Taro Kurashima"
+            },
+            {
+                "name": "Shin'ichi Warisawa"
+            },
+            {
+                "name": "Yuki Ban"
+            }
+        ],
+        "posY": "25%"
+    }
+}

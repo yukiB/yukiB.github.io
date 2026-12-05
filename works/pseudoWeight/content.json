@@ -1,0 +1,334 @@
+{
+    "jp": {
+        "title": "Pseudo-Hapticsによる\n\n重さ知覚の操作",
+        "top": "header.jpg",
+        "about": [
+            {
+                "type": "text",
+                "content": [
+                    "バーチャル物体を持ち上げたり持ち下げたりするときの視覚的な動きをわずかに操作することで，専用の力覚提示装置を使わずに「重さ」や「抵抗感」を感じさせる Pseudo-Haptics の研究です．物体の見た目の素材や慣れ（馴化），年齢・性別といった個人差要因が効果に与える影響を体系的に調べるとともに，視点移動や手の変形表現を組み合わせて効果を増強する手法を提案しています．",
+                    "近年は，持ち上げ動作だけでなく持ち下げ動作でも重さを増強できる視覚操作手法や，全身運動における負荷感の変調へと展開しており，VRトレーニング・リハビリテーション・遠隔作業支援などへの応用を見据えています．"
+                ]
+            }
+        ],
+        "publication": [
+            {
+                "title": "Invisible Load: Viewpoint-Coupled Pseudo-Haptic Weight for Whole-Body VR Lifting",
+                "publish": "ACM SIGGRAPH Asia 2026 Emerging Technologies",
+                "vol": "pp. 1-2",
+                "when": 2026,
+                "where": "Kuala Lumpur, Malaysia",
+                "doi": "https://doi.org/10.1145/3829251.3839416",
+                "award": "",
+                "authors": [
+                    "Riku Watanabe",
+                    "Mitsuru Ito",
+                    "Akifumi Takahashi",
+                    "Keigo Ushiyama",
+                    "Tomohiro Amemiya",
+                    "Yuki Ban"
+                ]
+            },
+            {
+                "title": "A Demonstration System to Investigate Heaviness and Softness of a Deformable Stick",
+                "publish": "AsiaHaptics 2026 (Demo)",
+                "vol": "",
+                "when": 2026,
+                "where": "Incheon, Korea",
+                "doi": "",
+                "award": "AsiaHaptics Outstanding Demo in Perception & Science",
+                "authors": [
+                    "Yusuke Ujitoko",
+                    "Yuki Ban"
+                ]
+            },
+            {
+                "title": "Pseudo-Haptics for Lowering Movements: Enhancing Perceived Weight via Initial Lifting Phase Modulation",
+                "publish": "IEEE Transactions on Visualization and Computer Graphics",
+                "vol": "Early Access",
+                "when": 2026,
+                "where": "",
+                "doi": "https://doi.org/10.1109/TVCG.2026.3750156",
+                "award": "",
+                "authors": [
+                    "Yuki Ban",
+                    "Kazuki Shimamura",
+                    "Yusuke Ujitoko",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Self-Hand Joint Deformation with Contact-Color Cueing for Pseudo-Weight and Pressure in VR: A Deployable Design with Initial Validation",
+                "publish": "Augmented Humans 2026",
+                "vol": "pp.479-488",
+                "when": 2026,
+                "where": "",
+                "doi": "https://doi.org/10.1145/3795011.3795039",
+                "award": "",
+                "authors": [
+                    "Weiya Chen",
+                    "Mitsuru Ito",
+                    "Riku Watanabe",
+                    "Tomohiro Amemiya",
+                    "Yuki Ban"
+                ]
+            },
+            {
+                "title": "Enhancing Pseudo-Haptics on the Hand by Viewpoint Shifts in VR",
+                "publish": "IEEE ISMAR 2025",
+                "vol": "pp. 476-484",
+                "when": 2025,
+                "where": "",
+                "doi": "https://doi.org/10.1109/ISMAR67309.2025.00058",
+                "award": "",
+                "authors": [
+                    "Riku Watanabe",
+                    "Mitsuru Ito",
+                    "Akifumi Takahashi",
+                    "Tomohiro Amemiya",
+                    "Yuki Ban"
+                ]
+            },
+            {
+                "title": "Effect of Virtual Object Material on the Pseudo-Haptic Weight",
+                "publish": "IEEE Access",
+                "vol": "vol. 12",
+                "when": 2024,
+                "where": "",
+                "doi": "https://doi.org/10.1109/ACCESS.2024.3511078",
+                "award": "",
+                "authors": [
+                    "Kazuki Shimamura",
+                    "Yuki Shimomura",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Influence of Habituation on Pseudo-Haptic Weight Perception of Virtual Objects",
+                "publish": "Frontiers in Virtual Reality",
+                "vol": "5:1442829",
+                "when": 2024,
+                "where": "",
+                "doi": "https://doi.org/10.3389/frvir.2024.1442829",
+                "award": "",
+                "authors": [
+                    "Kenta Ito",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Age and Gender Differences in the Pseudo-Haptic Effect on Computer Mouse Operation in a Desktop Environment",
+                "publish": "IEEE Transactions on Visualization and Computer Graphics",
+                "vol": "vol. 30, no. 8, pp. 5566-5580",
+                "when": 2024,
+                "where": "",
+                "doi": "https://doi.org/10.1109/TVCG.2023.3295389",
+                "award": "",
+                "authors": [
+                    "Yuki Ban",
+                    "Yusuke Ujitoko"
+                ]
+            },
+            {
+                "title": "Survey of Pseudo-haptics: Haptic Feedback Design and Application Proposals",
+                "publish": "IEEE Transactions on Haptics",
+                "vol": "Vol.14 No.4 pp.699-711",
+                "when": 2021,
+                "where": "",
+                "doi": "https://doi.org/10.1109/TOH.2021.3077619",
+                "award": "",
+                "authors": [
+                    "Yusuke Ujitoko",
+                    "Yuki Ban"
+                ]
+            }
+        ],
+        "media": [],
+        "exhibition": [],
+        "contributor": [
+            {
+                "name": "伴 祐樹"
+            },
+            {
+                "name": "宇治土公 雄介"
+            },
+            {
+                "name": "島村 一輝"
+            },
+            {
+                "name": "伊藤 健太"
+            },
+            {
+                "name": "割澤 伸一"
+            }
+        ]
+    },
+    "en": {
+        "title": "Manipulating Weight Perception\n\nusing Pseudo-Haptics",
+        "top": "header.jpg",
+        "about": [
+            {
+                "type": "text",
+                "content": [
+                    "This line of research explores pseudo-haptics: making users feel weight and resistance without dedicated force-feedback hardware, by subtly manipulating the visual motion of virtual objects during lifting and lowering. We systematically investigate how factors such as the visual material of objects, habituation, and individual differences (age and gender) modulate the effect, and propose techniques that enhance it through viewpoint shifts and hand-deformation cues.",
+                    "Recent work extends the approach to lowering movements and whole-body exercise, aiming at applications in VR training, rehabilitation, and remote work support."
+                ]
+            }
+        ],
+        "publication": [
+            {
+                "title": "Invisible Load: Viewpoint-Coupled Pseudo-Haptic Weight for Whole-Body VR Lifting",
+                "publish": "ACM SIGGRAPH Asia 2026 Emerging Technologies",
+                "vol": "pp. 1-2",
+                "when": 2026,
+                "where": "Kuala Lumpur, Malaysia",
+                "doi": "https://doi.org/10.1145/3829251.3839416",
+                "award": "",
+                "authors": [
+                    "Riku Watanabe",
+                    "Mitsuru Ito",
+                    "Akifumi Takahashi",
+                    "Keigo Ushiyama",
+                    "Tomohiro Amemiya",
+                    "Yuki Ban"
+                ]
+            },
+            {
+                "title": "A Demonstration System to Investigate Heaviness and Softness of a Deformable Stick",
+                "publish": "AsiaHaptics 2026 (Demo)",
+                "vol": "",
+                "when": 2026,
+                "where": "Incheon, Korea",
+                "doi": "",
+                "award": "AsiaHaptics Outstanding Demo in Perception & Science",
+                "authors": [
+                    "Yusuke Ujitoko",
+                    "Yuki Ban"
+                ]
+            },
+            {
+                "title": "Pseudo-Haptics for Lowering Movements: Enhancing Perceived Weight via Initial Lifting Phase Modulation",
+                "publish": "IEEE Transactions on Visualization and Computer Graphics",
+                "vol": "Early Access",
+                "when": 2026,
+                "where": "",
+                "doi": "https://doi.org/10.1109/TVCG.2026.3750156",
+                "award": "",
+                "authors": [
+                    "Yuki Ban",
+                    "Kazuki Shimamura",
+                    "Yusuke Ujitoko",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Self-Hand Joint Deformation with Contact-Color Cueing for Pseudo-Weight and Pressure in VR: A Deployable Design with Initial Validation",
+                "publish": "Augmented Humans 2026",
+                "vol": "pp.479-488",
+                "when": 2026,
+                "where": "",
+                "doi": "https://doi.org/10.1145/3795011.3795039",
+                "award": "",
+                "authors": [
+                    "Weiya Chen",
+                    "Mitsuru Ito",
+                    "Riku Watanabe",
+                    "Tomohiro Amemiya",
+                    "Yuki Ban"
+                ]
+            },
+            {
+                "title": "Enhancing Pseudo-Haptics on the Hand by Viewpoint Shifts in VR",
+                "publish": "IEEE ISMAR 2025",
+                "vol": "pp. 476-484",
+                "when": 2025,
+                "where": "",
+                "doi": "https://doi.org/10.1109/ISMAR67309.2025.00058",
+                "award": "",
+                "authors": [
+                    "Riku Watanabe",
+                    "Mitsuru Ito",
+                    "Akifumi Takahashi",
+                    "Tomohiro Amemiya",
+                    "Yuki Ban"
+                ]
+            },
+            {
+                "title": "Effect of Virtual Object Material on the Pseudo-Haptic Weight",
+                "publish": "IEEE Access",
+                "vol": "vol. 12",
+                "when": 2024,
+                "where": "",
+                "doi": "https://doi.org/10.1109/ACCESS.2024.3511078",
+                "award": "",
+                "authors": [
+                    "Kazuki Shimamura",
+                    "Yuki Shimomura",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Influence of Habituation on Pseudo-Haptic Weight Perception of Virtual Objects",
+                "publish": "Frontiers in Virtual Reality",
+                "vol": "5:1442829",
+                "when": 2024,
+                "where": "",
+                "doi": "https://doi.org/10.3389/frvir.2024.1442829",
+                "award": "",
+                "authors": [
+                    "Kenta Ito",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Age and Gender Differences in the Pseudo-Haptic Effect on Computer Mouse Operation in a Desktop Environment",
+                "publish": "IEEE Transactions on Visualization and Computer Graphics",
+                "vol": "vol. 30, no. 8, pp. 5566-5580",
+                "when": 2024,
+                "where": "",
+                "doi": "https://doi.org/10.1109/TVCG.2023.3295389",
+                "award": "",
+                "authors": [
+                    "Yuki Ban",
+                    "Yusuke Ujitoko"
+                ]
+            },
+            {
+                "title": "Survey of Pseudo-haptics: Haptic Feedback Design and Application Proposals",
+                "publish": "IEEE Transactions on Haptics",
+                "vol": "Vol.14 No.4 pp.699-711",
+                "when": 2021,
+                "where": "",
+                "doi": "https://doi.org/10.1109/TOH.2021.3077619",
+                "award": "",
+                "authors": [
+                    "Yusuke Ujitoko",
+                    "Yuki Ban"
+                ]
+            }
+        ],
+        "media": [],
+        "exhibition": [],
+        "contributor": [
+            {
+                "name": "Yuki Ban"
+            },
+            {
+                "name": "Yusuke Ujitoko"
+            },
+            {
+                "name": "Kazuki Shimamura"
+            },
+            {
+                "name": "Kenta Ito"
+            },
+            {
+                "name": "Shin'ichi Warisawa"
+            }
+        ]
+    }
+}

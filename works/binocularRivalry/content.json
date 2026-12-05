@@ -1,0 +1,238 @@
+{
+    "jp": {
+        "title": "両眼視野闘争を用いた\n\n超常現象・光沢感の視覚表現",
+        "top": "top.jpg",
+        "about": [
+            {
+                "type": "text",
+                "content": [
+                    "左右の眼に異なる映像を提示したときに知覚が揺らぐ「両眼視野闘争」を，新しい視覚表現のための道具として活用する研究です．左右眼の色差によって視野闘争を意図的に誘発することで，幽霊のように実在感が曖昧で不思議な「超常現象」的な見え方をVR空間内に作り出す手法を構築しました．",
+                    "さらに，左右眼のハイライト強度の非対称性が光沢知覚に与える影響を解明し，遠距離からでも豊かな光沢感を提示する手法や，シーンに重畳せずに情報を提示できるUIなど，両眼間の違いを設計変数とした視覚表現の体系化を進めています．"
+                ]
+            },
+            {
+                "type": "movie",
+                "content": "FpO6o1_0HDQ"
+            }
+        ],
+        "publication": [
+            {
+                "title": "Gloss Perception in VR at Long Viewing Distances: Effects of Binocular Highlight Intensity Asymmetry",
+                "publish": "IEEE Transactions on Visualization and Computer Graphics",
+                "vol": "Early Access",
+                "when": 2026,
+                "where": "",
+                "doi": "https://doi.org/10.1109/TVCG.2026.3679063",
+                "award": "",
+                "authors": [
+                    "Kai Guo",
+                    "Juro Hosoi",
+                    "Yuki Shimomura",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Visual Presentation Method for Paranormal Phenomena through Binocular Rivalry Induced by Dichoptic Color Differences",
+                "publish": "IEEE Transactions on Visualization and Computer Graphics",
+                "vol": "vol. 31, No. 5, pp.3296-3305",
+                "when": 2025,
+                "where": "",
+                "doi": "https://doi.org/10.1109/TVCG.2025.3549172",
+                "award": "",
+                "authors": [
+                    "Kai Guo",
+                    "Juro Hosoi",
+                    "Yuki Shimomura",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Demonstration of Visual Presentation Method for Paranormal Phenomena Through Binocular Rivalry Induced by Dichoptic Color Differences",
+                "publish": "IEEE Virtual Reality (VR) 2025 (Demo)",
+                "vol": "pp.1622-1623",
+                "when": 2025,
+                "where": "",
+                "doi": "https://doi.org/10.1109/VRW66409.2025.00456",
+                "award": "",
+                "authors": [
+                    "Kai Guo",
+                    "Juro Hosoi",
+                    "Yuki Shimomura",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Paranormal Phenomenon Visual Experience through Binocular Rivalry in Virtual Reality",
+                "publish": "ACM SIGGRAPH Asia 2024 Emerging Technologies",
+                "vol": "pp. 11:1-11:2",
+                "when": 2024,
+                "where": "",
+                "doi": "https://doi.org/10.1145/3681755.3688949",
+                "award": "Audience Choice: Best Demo Award",
+                "authors": [
+                    "Kai Guo",
+                    "Juro Hosoi",
+                    "Yuki Ban",
+                    "Yuki Shimomura",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "GUI Presentation Method based on Binocular Rivalry for Non-overlay Information Recognition in Visual Scenes",
+                "publish": "Augmented Humans 2024",
+                "vol": "pp.193-204",
+                "when": 2024,
+                "where": "",
+                "doi": "https://doi.org/10.1145/3652920.3652939",
+                "award": "",
+                "authors": [
+                    "Guo Kai",
+                    "Yuki Shimomura",
+                    "Juro Hosoi",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            }
+        ],
+        "media": [],
+        "exhibition": [],
+        "contributor": [
+            {
+                "name": "郭 凱"
+            },
+            {
+                "name": "細井 十楽"
+            },
+            {
+                "name": "下村 祐樹"
+            },
+            {
+                "name": "伴 祐樹"
+            },
+            {
+                "name": "割澤 伸一"
+            }
+        ]
+    },
+    "en": {
+        "title": "Visual Presentation of Paranormal Phenomena\n\nand Glossiness using Binocular Rivalry",
+        "top": "top.jpg",
+        "about": [
+            {
+                "type": "text",
+                "content": [
+                    "This research harnesses binocular rivalry — the perceptual alternation that occurs when the two eyes receive different images — as a design tool for novel visual expression. By deliberately inducing rivalry through dichoptic color differences, we created ghost-like, 'paranormal' appearances whose presence feels ambiguous in VR.",
+                    "We further investigate how interocular asymmetry of highlight intensity shapes gloss perception, enabling rich glossiness at long viewing distances, and explore rivalry-based UI presentation that does not overlay the visual scene — building a systematic design space of dichoptic visual expression."
+                ]
+            },
+            {
+                "type": "movie",
+                "content": "FpO6o1_0HDQ"
+            }
+        ],
+        "publication": [
+            {
+                "title": "Gloss Perception in VR at Long Viewing Distances: Effects of Binocular Highlight Intensity Asymmetry",
+                "publish": "IEEE Transactions on Visualization and Computer Graphics",
+                "vol": "Early Access",
+                "when": 2026,
+                "where": "",
+                "doi": "https://doi.org/10.1109/TVCG.2026.3679063",
+                "award": "",
+                "authors": [
+                    "Kai Guo",
+                    "Juro Hosoi",
+                    "Yuki Shimomura",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Visual Presentation Method for Paranormal Phenomena through Binocular Rivalry Induced by Dichoptic Color Differences",
+                "publish": "IEEE Transactions on Visualization and Computer Graphics",
+                "vol": "vol. 31, No. 5, pp.3296-3305",
+                "when": 2025,
+                "where": "",
+                "doi": "https://doi.org/10.1109/TVCG.2025.3549172",
+                "award": "",
+                "authors": [
+                    "Kai Guo",
+                    "Juro Hosoi",
+                    "Yuki Shimomura",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Demonstration of Visual Presentation Method for Paranormal Phenomena Through Binocular Rivalry Induced by Dichoptic Color Differences",
+                "publish": "IEEE Virtual Reality (VR) 2025 (Demo)",
+                "vol": "pp.1622-1623",
+                "when": 2025,
+                "where": "",
+                "doi": "https://doi.org/10.1109/VRW66409.2025.00456",
+                "award": "",
+                "authors": [
+                    "Kai Guo",
+                    "Juro Hosoi",
+                    "Yuki Shimomura",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Paranormal Phenomenon Visual Experience through Binocular Rivalry in Virtual Reality",
+                "publish": "ACM SIGGRAPH Asia 2024 Emerging Technologies",
+                "vol": "pp. 11:1-11:2",
+                "when": 2024,
+                "where": "",
+                "doi": "https://doi.org/10.1145/3681755.3688949",
+                "award": "Audience Choice: Best Demo Award",
+                "authors": [
+                    "Kai Guo",
+                    "Juro Hosoi",
+                    "Yuki Ban",
+                    "Yuki Shimomura",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "GUI Presentation Method based on Binocular Rivalry for Non-overlay Information Recognition in Visual Scenes",
+                "publish": "Augmented Humans 2024",
+                "vol": "pp.193-204",
+                "when": 2024,
+                "where": "",
+                "doi": "https://doi.org/10.1145/3652920.3652939",
+                "award": "",
+                "authors": [
+                    "Guo Kai",
+                    "Yuki Shimomura",
+                    "Juro Hosoi",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            }
+        ],
+        "media": [],
+        "exhibition": [],
+        "contributor": [
+            {
+                "name": "Kai Guo"
+            },
+            {
+                "name": "Juro Hosoi"
+            },
+            {
+                "name": "Yuki Shimomura"
+            },
+            {
+                "name": "Yuki Ban"
+            },
+            {
+                "name": "Shin'ichi Warisawa"
+            }
+        ]
+    }
+}

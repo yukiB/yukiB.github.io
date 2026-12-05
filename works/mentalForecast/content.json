@@ -1,0 +1,188 @@
+{
+    "jp": {
+        "title": "生体情報を用いた\n\n心身状態推定とメンタルヘルス予報",
+        "top": "header.jpg",
+        "about": [
+            {
+                "type": "text",
+                "content": [
+                    "日常生活の中で計測できる生理指標や認知課題への反応から，慢性ストレスやメンタル状態を推定する研究です．交感神経の鎮静時間に着目した慢性ストレス推定や，生理信号と認知課題を組み合わせたマルチモーダル推定手法を提案しています．",
+                    "さらに，推定した状態を「天気予報」のように1週間先まで見通せる形で提示するメンタルヘルス予報の効果を検証し，先の見通しを持った行動計画やセルフケアの支援を目指しています．日常環境での認知パフォーマンス・生体データ収集を支えるツール DailyExp の開発も行っています．"
+                ]
+            }
+        ],
+        "publication": [
+            {
+                "title": "Multimodal Estimation of Chronic Stress Using Physiological Signals and Cognitive Task Performance",
+                "publish": "BIOSIGNALS 2026",
+                "vol": "pp.172-183",
+                "when": 2026,
+                "where": "",
+                "doi": "https://doi.org/10.5220/0014490500004070",
+                "award": "",
+                "authors": [
+                    "Jiayi Hu",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Planning the Future in a Longer Perspective: Effects of a One-week Forecast of Mental Health",
+                "publish": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT)",
+                "vol": "vol. 8, no. 1, pp. 1-20",
+                "when": 2024,
+                "where": "",
+                "doi": "https://doi.org/10.1145/3643538",
+                "award": "",
+                "authors": [
+                    "Naoki Tateyama",
+                    "Ryota Yokomura",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa",
+                    "Rui Fukui"
+                ]
+            },
+            {
+                "title": "Enhancing User Engagement in DailyExp: A Tool for Collecting Cognitive Performance and Physiological Data with Engaging Behavioral Design",
+                "publish": "International Journal on Advances in Life Sciences",
+                "vol": "vol. 16, no. 1 & 2",
+                "when": 2024,
+                "where": "",
+                "doi": "",
+                "award": "",
+                "authors": [
+                    "Xianyin Hu",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Estimation of Chronic Stress by Measuring Sympathetic Sedation Time",
+                "publish": "BIOSIGNALS 2021",
+                "vol": "pp. 292-298",
+                "when": 2021,
+                "where": "",
+                "doi": "https://doi.org/10.5220/0010326502920298",
+                "award": "",
+                "authors": [
+                    "Masahiro Inazawa",
+                    "Yuki Ban",
+                    "Naoki Tateyama",
+                    "Shin'ichi Warisawa"
+                ]
+            }
+        ],
+        "media": [],
+        "exhibition": [],
+        "contributor": [
+            {
+                "name": "立山 直樹"
+            },
+            {
+                "name": "胡 献引"
+            },
+            {
+                "name": "胡 佳儀"
+            },
+            {
+                "name": "伴 祐樹"
+            },
+            {
+                "name": "割澤 伸一"
+            }
+        ]
+    },
+    "en": {
+        "title": "Mental-State Estimation and\n\nMental Health Forecasting from Biosignals",
+        "top": "header.jpg",
+        "about": [
+            {
+                "type": "text",
+                "content": [
+                    "This research estimates chronic stress and mental states from physiological indices and responses to cognitive tasks that can be measured in daily life. We proposed chronic-stress estimation focusing on sympathetic sedation time, and multimodal estimation methods combining physiological signals with cognitive tasks.",
+                    "We also examined the effects of presenting estimated states as a one-week 'mental health forecast,' supporting longer-perspective planning and self-care. We develop DailyExp, a tool for collecting cognitive performance and physiological data in everyday environments."
+                ]
+            }
+        ],
+        "publication": [
+            {
+                "title": "Multimodal Estimation of Chronic Stress Using Physiological Signals and Cognitive Task Performance",
+                "publish": "BIOSIGNALS 2026",
+                "vol": "pp.172-183",
+                "when": 2026,
+                "where": "",
+                "doi": "https://doi.org/10.5220/0014490500004070",
+                "award": "",
+                "authors": [
+                    "Jiayi Hu",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Planning the Future in a Longer Perspective: Effects of a One-week Forecast of Mental Health",
+                "publish": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT)",
+                "vol": "vol. 8, no. 1, pp. 1-20",
+                "when": 2024,
+                "where": "",
+                "doi": "https://doi.org/10.1145/3643538",
+                "award": "",
+                "authors": [
+                    "Naoki Tateyama",
+                    "Ryota Yokomura",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa",
+                    "Rui Fukui"
+                ]
+            },
+            {
+                "title": "Enhancing User Engagement in DailyExp: A Tool for Collecting Cognitive Performance and Physiological Data with Engaging Behavioral Design",
+                "publish": "International Journal on Advances in Life Sciences",
+                "vol": "vol. 16, no. 1 & 2",
+                "when": 2024,
+                "where": "",
+                "doi": "",
+                "award": "",
+                "authors": [
+                    "Xianyin Hu",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Estimation of Chronic Stress by Measuring Sympathetic Sedation Time",
+                "publish": "BIOSIGNALS 2021",
+                "vol": "pp. 292-298",
+                "when": 2021,
+                "where": "",
+                "doi": "https://doi.org/10.5220/0010326502920298",
+                "award": "",
+                "authors": [
+                    "Masahiro Inazawa",
+                    "Yuki Ban",
+                    "Naoki Tateyama",
+                    "Shin'ichi Warisawa"
+                ]
+            }
+        ],
+        "media": [],
+        "exhibition": [],
+        "contributor": [
+            {
+                "name": "Naoki Tateyama"
+            },
+            {
+                "name": "Xianyin Hu"
+            },
+            {
+                "name": "Jiayi Hu"
+            },
+            {
+                "name": "Yuki Ban"
+            },
+            {
+                "name": "Shin'ichi Warisawa"
+            }
+        ]
+    }
+}

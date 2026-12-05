@@ -6,7 +6,7 @@
             {
                 "type": "text",
                 "content": [
-                    "柔らかい毛並みの触感提示はアニマルセラピーやオンラインショッピング，エンターテインメント等への幅広い需要があります．本研究では、手の動きに合わせてPseudo-hapticsと空中超音波触覚刺激をインタラクティブに提示することで，柔らかくボリューム感のある毛並みを撫でることのできる体験を実現しました．",
+                    "柔らかい毛並みの触感提示はアニマルセラピーやオンラインショッピング，エンターテインメント等への幅広い需要があります．本研究では，手の動きに合わせてPseudo-hapticsと空中超音波触覚刺激をインタラクティブに提示することで，柔らかくボリューム感のある毛並みを撫でることのできる体験を実現しました．",
                     "毛並みは皮膚に対して非常に柔らかく刺激強度が小さいため，振動子等のデバイスとの接触感が感覚提示を阻害するという課題がありました．また，毛並みは細い毛による微細な刺激が空間的に提示されるため，物理的な再現には空間的に広がる微細な構造(毛を再現した構造)が必要でした．以上の理由から，多くのアプローチが触感の提示に毛や毛を再現した構造を利用してきました．それに対して本研究では，パラメトリックスピーカにより非接触に触感を提示し，詩触覚刺激を組み合わせることにより，空間的に密な触覚情報として知覚させる手法を構築しました．"
                 ]
             },
@@ -21,15 +21,49 @@
                 ]
             },
             {
+                "type": "text",
+                "content": [
+                    "さらに，呼吸するように動く猫のぬいぐるみを撫でるインタラクションや，実在する動物（アマミノクロウサギ）の毛並みの触り心地の再現へと展開を進めており，アニマルセラピーや環境教育への応用を検証しています．"
+                ]
+            },
+            {
                 "type": "image",
                 "content": "concept.png"
             }
         ],
         "publication": [
             {
+                "title": "Touching a Cat Without Touch: Does Mid-Air Ultrasound Haptic Feedback Promote Relaxation in Virtual Cat Interaction?",
+                "publish": "CHI '26: ACM CHI Conference on Human Factors in Computing Systems",
+                "vol": "No.196, pp.1-19",
+                "when": 2026,
+                "where": "",
+                "doi": "https://doi.org/10.1145/3772318.3790818",
+                "award": "",
+                "authors": [
+                    "Juro Hosoi",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Demonstration of Petting Interaction with Breathing Cat Using Mid-Air Ultrasound Haptic Feedback",
+                "publish": "IEEE Virtual Reality (VR) 2025 (Demo)",
+                "vol": "pp.1596-1597",
+                "when": 2025,
+                "where": "",
+                "doi": "",
+                "award": "",
+                "authors": [
+                    "Juro Hosoi",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
                 "title": "Voluminous Fur Stroking Experience through Interactive Visuo-Haptic Model in Virtual Reality",
                 "publish": "IEEE Transaction on Haptics",
-                "vol": "Early Access",
+                "vol": "vol. 18, No. 1, pp.232-243",
                 "when": 2024,
                 "where": "",
                 "doi": "https://doi.org/10.1109/TOH.2024.3521418",
@@ -40,9 +74,34 @@
                     "Yuki Ban",
                     "Shin'ichi Warisawa"
                 ]
+            },
+            {
+                "title": "FurAir: Non-contact Presentation of Soft Fur Texture by Psuedo-haptics and Mid-air Ultrasound Haptic Feedback",
+                "publish": "ACM SIGGRAPH Asia 2023 Emerging Technologies",
+                "vol": "pp. 10:1-10:2",
+                "when": 2023,
+                "where": "",
+                "doi": "https://doi.org/10.1145/3610541.3614585",
+                "award": "",
+                "authors": [
+                    "Juro Hosoi",
+                    "Du Jin",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
             }
         ],
         "media": [
+            {
+                "content": "「思ったよりもふもふ…」クロウサギの触り心地、超音波で再現　奄美高校, 南日本新聞, 2026年11月"
+            },
+            {
+                "content": "超音波で触覚再現　東大研究者らが出前授業　ＶＲでアマミノクロウサギ触る　奄美情報処理専門学校, 南海日日新聞, 2026年10月",
+                "link": "https://www.nankainn.com/news/education/%E8%B6%85%E9%9F%B3%E6%B3%A2%E3%81%A7%E8%A7%A6%E8%A6%9A%E5%86%8D%E7%8F%BE%E3%80%80%E6%9D%B1%E5%A4%A7%E7%A0%94%E7%A9%B6%E8%80%85%E3%82%89%E3%81%8C%E5%87%BA%E5%89%8D%E6%8E%88%E6%A5%AD%E3%80%80%EF%BD%96"
+            },
+            {
+                "content": "アマミノクロウサギの触感を再現する出前授業（奄美市）が紹介されました, NHK 鹿児島版ニュース, 2026年10月"
+            },
             {
                 "content": "熱田麻貴, 東京大学、柔らかい触感を超音波で再現する技術を展示, 日経クロステック, 2024年8月",
                 "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02918/082200002/?n_cid=nbpnxt_twed_it"
@@ -95,18 +154,67 @@
                 ]
             },
             {
+                "type": "text",
+                "content": [
+                    "We are further extending this work to petting interaction with a breathing cat plush and to reproducing the touch of real animals such as the Amami rabbit, exploring applications in animal therapy and environmental education."
+                ]
+            },
+            {
                 "type": "image",
                 "content": "concept.png"
             }
         ],
         "publication": [
             {
+                "title": "Touching a Cat Without Touch: Does Mid-Air Ultrasound Haptic Feedback Promote Relaxation in Virtual Cat Interaction?",
+                "publish": "CHI '26: ACM CHI Conference on Human Factors in Computing Systems",
+                "vol": "No.196, pp.1-19",
+                "when": 2026,
+                "where": "",
+                "doi": "https://doi.org/10.1145/3772318.3790818",
+                "award": "",
+                "authors": [
+                    "Juro Hosoi",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Demonstration of Petting Interaction with Breathing Cat Using Mid-Air Ultrasound Haptic Feedback",
+                "publish": "IEEE Virtual Reality (VR) 2025 (Demo)",
+                "vol": "pp.1596-1597",
+                "when": 2025,
+                "where": "",
+                "doi": "",
+                "award": "",
+                "authors": [
+                    "Juro Hosoi",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
                 "title": "Voluminous Fur Stroking Experience through Interactive Visuo-Haptic Model in Virtual Reality",
                 "publish": "IEEE Transaction on Haptics",
-                "vol": "Early Access",
+                "vol": "vol. 18, No. 1, pp.232-243",
                 "when": 2024,
                 "where": "",
                 "doi": "https://doi.org/10.1109/TOH.2024.3521418",
+                "award": "",
+                "authors": [
+                    "Juro Hosoi",
+                    "Du Jin",
+                    "Yuki Ban",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "FurAir: Non-contact Presentation of Soft Fur Texture by Psuedo-haptics and Mid-air Ultrasound Haptic Feedback",
+                "publish": "ACM SIGGRAPH Asia 2023 Emerging Technologies",
+                "vol": "pp. 10:1-10:2",
+                "when": 2023,
+                "where": "",
+                "doi": "https://doi.org/10.1145/3610541.3614585",
                 "award": "",
                 "authors": [
                     "Juro Hosoi",

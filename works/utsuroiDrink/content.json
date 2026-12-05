@@ -1,0 +1,218 @@
+{
+    "jp": {
+        "title": "飲用中の濃度・混合率変化による\n\n味知覚のデザイン",
+        "top": "header.jpg",
+        "about": [
+            {
+                "type": "text",
+                "content": [
+                    "飲み物の味の印象は飲み始めから飲み終わりまで一定ではなく，飲み進めるにつれて慣れ（馴化）によって薄れていきます．この時間的な変化に着目し，飲んでいる最中に飲料の濃度や混合率を連続的に変化させることで，味の感じ方をデザインする研究です．",
+                    "2台のポンプで水とショ糖溶液の混合比を制御し，飲用中の糖度を連続的に変化させる装置「DynaDrink」を開発しました．飲み進めるにつれて糖度を徐々に高めていくと，甘味に馴化しやすい人では，知覚される甘味の総量が増強されることを確認しています．"
+                ]
+            },
+            {
+                "type": "image",
+                "content": "dynadrink.jpg"
+            },
+            {
+                "type": "text",
+                "content": [
+                    "さらに，グラスの構造だけでこの体験を実現する「うつろいドリンク」を提案しています．仕切り板で上下二層に分けたグラスを傾けると，仕切り板の穴を通じて下層の飲料が流れ込み，飲み進めるにつれて2種類の飲料の混合率が連続的に変化します．黒ビールからジンジャーエールへと移ろう一杯で，コクとキレの両立を目指しています．"
+                ]
+            },
+            {
+                "type": "image",
+                "content": "glass.jpg"
+            }
+        ],
+        "publication": [
+            {
+                "title": "うつろいドリンク: コクとキレを両立するための連続的な飲料混合率変化グラスの提案",
+                "publish": "インタラクション2026 インタラクティブ発表(プレミアム発表)",
+                "vol": "1C58",
+                "when": 2026,
+                "where": "",
+                "doi": "",
+                "award": "",
+                "authors": [
+                    "日塔諒太",
+                    "小宮晨一",
+                    "割澤伸一",
+                    "伴祐樹"
+                ]
+            },
+            {
+                "title": "Gradual increases in sugar concentration enhance total perceived sweetness in individuals prone to sweetness habituation",
+                "publish": "Frontiers in Psychology",
+                "vol": "16:1561107",
+                "when": 2025,
+                "where": "",
+                "doi": "https://doi.org/10.3389/fpsyg.2025.1561107",
+                "award": "",
+                "authors": [
+                    "Ryota Nitto",
+                    "Yuki Ban",
+                    "Rui Fukui",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "ショ糖溶液の摂取過程に応じた糖度変動による甘味知覚変化",
+                "publish": "日本味と匂学会第57回大会",
+                "vol": "A-17",
+                "when": 2023,
+                "where": "",
+                "doi": "",
+                "award": "",
+                "authors": [
+                    "日塔諒太",
+                    "伴祐樹",
+                    "福井類",
+                    "割澤伸一"
+                ]
+            },
+            {
+                "title": "飲料飲用の過程に応じた糖度制御による味知覚変化",
+                "publish": "日本バーチャルリアリティ学会第27回大会",
+                "vol": "3E4-5",
+                "when": 2022,
+                "where": "",
+                "doi": "",
+                "award": "",
+                "authors": [
+                    "日塔諒太",
+                    "伴祐樹",
+                    "福井類",
+                    "割澤伸一"
+                ]
+            }
+        ],
+        "media": [],
+        "exhibition": [],
+        "contributor": [
+            {
+                "name": "日塔 諒太"
+            },
+            {
+                "name": "小宮 晨一"
+            },
+            {
+                "name": "福井 類"
+            },
+            {
+                "name": "割澤 伸一"
+            },
+            {
+                "name": "伴 祐樹"
+            }
+        ]
+    },
+    "en": {
+        "title": "Designing Taste Perception by Changing\n\nConcentration and Mixture while Drinking",
+        "top": "header.jpg",
+        "about": [
+            {
+                "type": "text",
+                "content": [
+                    "The impression of a drink's taste is not constant from the first sip to the last; it fades through habituation as we keep drinking. Focusing on this temporal change, this research designs how taste is perceived by continuously changing the concentration or mixing ratio of a beverage while it is being consumed.",
+                    "We developed DynaDrink, a device that controls the mixing ratio of water and sucrose solution with two pumps to continuously change the sugar concentration during drinking. Gradually increasing the sugar concentration enhanced the total perceived sweetness in individuals prone to sweetness habituation."
+                ]
+            },
+            {
+                "type": "image",
+                "content": "dynadrink.jpg"
+            },
+            {
+                "type": "text",
+                "content": [
+                    "We also propose Utsuroi Drink, which realizes this experience through the structure of the glass alone. When a glass divided into upper and lower chambers by a perforated partition is tilted, the beverage in the lower chamber flows in through the hole, so the mixing ratio of the two beverages changes continuously as one drinks. A glass that shifts from stout to ginger ale aims to offer both richness and crispness."
+                ]
+            },
+            {
+                "type": "image",
+                "content": "glass.jpg"
+            }
+        ],
+        "publication": [
+            {
+                "title": "うつろいドリンク: コクとキレを両立するための連続的な飲料混合率変化グラスの提案",
+                "publish": "インタラクション2026 インタラクティブ発表(プレミアム発表)",
+                "vol": "1C58",
+                "when": 2026,
+                "where": "",
+                "doi": "",
+                "award": "",
+                "authors": [
+                    "日塔諒太",
+                    "小宮晨一",
+                    "割澤伸一",
+                    "伴祐樹"
+                ]
+            },
+            {
+                "title": "Gradual increases in sugar concentration enhance total perceived sweetness in individuals prone to sweetness habituation",
+                "publish": "Frontiers in Psychology",
+                "vol": "16:1561107",
+                "when": 2025,
+                "where": "",
+                "doi": "https://doi.org/10.3389/fpsyg.2025.1561107",
+                "award": "",
+                "authors": [
+                    "Ryota Nitto",
+                    "Yuki Ban",
+                    "Rui Fukui",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "ショ糖溶液の摂取過程に応じた糖度変動による甘味知覚変化",
+                "publish": "日本味と匂学会第57回大会",
+                "vol": "A-17",
+                "when": 2023,
+                "where": "",
+                "doi": "",
+                "award": "",
+                "authors": [
+                    "日塔諒太",
+                    "伴祐樹",
+                    "福井類",
+                    "割澤伸一"
+                ]
+            },
+            {
+                "title": "飲料飲用の過程に応じた糖度制御による味知覚変化",
+                "publish": "日本バーチャルリアリティ学会第27回大会",
+                "vol": "3E4-5",
+                "when": 2022,
+                "where": "",
+                "doi": "",
+                "award": "",
+                "authors": [
+                    "日塔諒太",
+                    "伴祐樹",
+                    "福井類",
+                    "割澤伸一"
+                ]
+            }
+        ],
+        "media": [],
+        "exhibition": [],
+        "contributor": [
+            {
+                "name": "Ryota Nitto"
+            },
+            {
+                "name": "Shin'ichi Komiya"
+            },
+            {
+                "name": "Rui Fukui"
+            },
+            {
+                "name": "Shin'ichi Warisawa"
+            },
+            {
+                "name": "Yuki Ban"
+            }
+        ]
+    }
+}

@@ -1,0 +1,174 @@
+{
+    "jp": {
+        "title": "睡眠時生体情報からの\n\n日中生産性推定",
+        "top": "header.jpg",
+        "about": [
+            {
+                "type": "text",
+                "content": [
+                    "睡眠中に計測した心拍・呼吸などの生体情報から，翌日の日中の生産性を推定する研究です．Transformerベースの推定モデルを構築するとともに，日常環境でも運用しやすいよう少数の特徴量セットでの推定可能性を検証しています．",
+                    "睡眠の前半・中盤・後半それぞれの生理的特徴が翌日のパフォーマンスにどのように寄与するかの解明も進めており，睡眠の質と日中の活動の質を結びつけた生活支援への応用を目指しています．"
+                ]
+            }
+        ],
+        "publication": [
+            {
+                "title": "Differential Contributions of Physiological Features across Early, Mid and Late Sleep Phases to Next Morning Cognitive Performance",
+                "publish": "BIOSIGNALS 2026",
+                "vol": "pp.94-106",
+                "when": 2026,
+                "where": "",
+                "doi": "https://doi.org/10.5220/0014402700004070",
+                "award": "",
+                "authors": [
+                    "Chijing Wang",
+                    "Ryota Nitto",
+                    "Yuki Ban",
+                    "Miki Nakai",
+                    "Jun'ichi Shimizu",
+                    "Tomoyoshi Ashikaga",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Estimating Daytime Productivity from Sleep-Time Biosignals with a Reduced Feature Set",
+                "publish": "World Sleep 2025",
+                "vol": "p.526",
+                "when": 2025,
+                "where": "",
+                "doi": "",
+                "award": "",
+                "authors": [
+                    "Chijing Wang",
+                    "Ryota Nitto",
+                    "Yuki Ban",
+                    "Miki Nakai",
+                    "Jun'ichi Shimizu",
+                    "Tomoyoshi Ashikaga",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Constructing a Transformer-based Model to Infer Daytime Productivity from Biometric Information During Sleep",
+                "publish": "AHFE 2024: International Conference on Human Systems Engineering and Design",
+                "vol": "Vol.158, pp.175-186",
+                "when": 2024,
+                "where": "",
+                "doi": "https://doi.org/10.54941/ahfe1005541",
+                "award": "",
+                "authors": [
+                    "Chijing Wang",
+                    "Ryota Nitto",
+                    "Takuo Kuroki",
+                    "Yuki Ban",
+                    "Miki Nakai",
+                    "Jun'ichi Shimizu",
+                    "Tomoyoshi Ashikaga",
+                    "Shin'ichi Warisawa"
+                ]
+            }
+        ],
+        "media": [],
+        "exhibition": [],
+        "contributor": [
+            {
+                "name": "王 馳景"
+            },
+            {
+                "name": "日塔 諒太"
+            },
+            {
+                "name": "伴 祐樹"
+            },
+            {
+                "name": "割澤 伸一"
+            }
+        ]
+    },
+    "en": {
+        "title": "Estimating Daytime Productivity\n\nfrom Sleep-Time Biosignals",
+        "top": "header.jpg",
+        "about": [
+            {
+                "type": "text",
+                "content": [
+                    "This research estimates next-day productivity from biosignals measured during sleep, such as heart rate and respiration. We constructed a Transformer-based estimation model and examined how well productivity can be inferred from a reduced feature set that is practical for everyday use.",
+                    "We are also elucidating how physiological features in early, mid, and late sleep differentially contribute to next-day performance, aiming at daily-life support that connects sleep quality with daytime activity."
+                ]
+            }
+        ],
+        "publication": [
+            {
+                "title": "Differential Contributions of Physiological Features across Early, Mid and Late Sleep Phases to Next Morning Cognitive Performance",
+                "publish": "BIOSIGNALS 2026",
+                "vol": "pp.94-106",
+                "when": 2026,
+                "where": "",
+                "doi": "https://doi.org/10.5220/0014402700004070",
+                "award": "",
+                "authors": [
+                    "Chijing Wang",
+                    "Ryota Nitto",
+                    "Yuki Ban",
+                    "Miki Nakai",
+                    "Jun'ichi Shimizu",
+                    "Tomoyoshi Ashikaga",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Estimating Daytime Productivity from Sleep-Time Biosignals with a Reduced Feature Set",
+                "publish": "World Sleep 2025",
+                "vol": "p.526",
+                "when": 2025,
+                "where": "",
+                "doi": "",
+                "award": "",
+                "authors": [
+                    "Chijing Wang",
+                    "Ryota Nitto",
+                    "Yuki Ban",
+                    "Miki Nakai",
+                    "Jun'ichi Shimizu",
+                    "Tomoyoshi Ashikaga",
+                    "Shin'ichi Warisawa"
+                ]
+            },
+            {
+                "title": "Constructing a Transformer-based Model to Infer Daytime Productivity from Biometric Information During Sleep",
+                "publish": "AHFE 2024: International Conference on Human Systems Engineering and Design",
+                "vol": "Vol.158, pp.175-186",
+                "when": 2024,
+                "where": "",
+                "doi": "https://doi.org/10.54941/ahfe1005541",
+                "award": "",
+                "authors": [
+                    "Chijing Wang",
+                    "Ryota Nitto",
+                    "Takuo Kuroki",
+                    "Yuki Ban",
+                    "Miki Nakai",
+                    "Jun'ichi Shimizu",
+                    "Tomoyoshi Ashikaga",
+                    "Shin'ichi Warisawa"
+                ]
+            }
+        ],
+        "media": [],
+        "exhibition": [],
+        "contributor": [
+            {
+                "name": "Chijing Wang"
+            },
+            {
+                "name": "Ryota Nitto"
+            },
+            {
+                "name": "Yuki Ban"
+            },
+            {
+                "name": "Shin'ichi Warisawa"
+            }
+        ]
+    }
+}
